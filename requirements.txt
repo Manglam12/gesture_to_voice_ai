@@ -1,0 +1,9 @@
+pip install opencv-python
+pip install mediapipe
+pip install tensorflow
+pip install pyttsx3
+pip install numpy
+pip install pandas
+python -m pip install tensorflow
+python -m pip uninstall tensorflow -y
+python -m pip install tensorflow==2.15.0
